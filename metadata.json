@@ -1,0 +1,6 @@
+{
+  "name": "খাঁটি মধু ঘর (Khati Modhu Ghor)",
+  "description": "প্রকৃতির খাঁটি স্বাদ, বিশ্বাসের সাথে। খাঁটি সুন্দরবনের মধু, সরিষা ও লিচু ফুলের মধু, ঘি, সরিষার তেল ও প্রাকৃতিক পণ্যের বিশ্বস্ত অনলাইন স্টোর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
